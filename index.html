@@ -62,6 +62,14 @@ img{display:block;height:auto;max-width:100%}
 .shp{width:18px;height:18px;flex:none}
 
 /* ===== top nav: row 1 brand + LINE, row 2 horizontal text menu (left) with dropdowns; blush when scrolled ===== */
+.ticker{background:#FFF1C9;color:#7A4A00;border-bottom:1px solid #F2D58A;overflow:hidden;white-space:nowrap;font-size:14px;font-weight:700;line-height:1;padding:8px 0}
+.ticker-track{display:inline-flex;animation:ticker 28s linear infinite}
+.ticker-track span{padding-right:4em}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ticker{background:#3A2E12;color:#F5D48A;border-color:#5A4718}}
+:root[data-theme="dark"] .ticker{background:#3A2E12;color:#F5D48A;border-color:#5A4718}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker{white-space:normal;padding:8px 16px;text-align:center;line-height:1.5}.ticker-track{animation:none;display:block}.ticker-track span+span{display:none}.ticker-track span{padding:0}}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);transition:background .25s,box-shadow .25s}
 .top.scrolled{background:var(--nav-blush);box-shadow:0 6px 18px rgba(60,35,20,.08)}
 .top .row1{display:flex;align-items:center;gap:14px;padding-block:12px 4px}
@@ -632,6 +640,7 @@ footer h3{color:var(--ink)}
 </svg>
 
 <header class="top" id="top">
+  <div class="ticker" role="note" aria-label="※活動小提醒：目前發現提前開好遊戲待機較有可能發生異常問題，建議於遊玩時再開啟遊戲。"><div class="ticker-track" aria-hidden="true"><span>※活動小提醒：目前發現提前開好遊戲待機較有可能發生異常問題，建議於遊玩時再開啟遊戲。</span><span>※活動小提醒：目前發現提前開好遊戲待機較有可能發生異常問題，建議於遊玩時再開啟遊戲。</span></div></div>
   <div class="wrap row1">
     <a class="brand" href="#home" aria-label="回首頁"><span class="mini" aria-hidden="true"><i style="background:#E21B3C"></i><i style="background:#1368CE"></i><i style="background:#D89E00"></i><i style="background:#26890C"></i></span>Kahoot!<b>資訊大全</b></a>
     <div class="grow"></div>
