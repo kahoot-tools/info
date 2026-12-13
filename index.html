@@ -200,7 +200,6 @@ ul.clean .sub-dots li::before{transform:none;content:"";position:absolute;left:2
 .nl-swipe+.swipe-thumbs{margin:0;max-width:640px}
 .gb-alert{background:#FDECEA;border:1.5px solid #E21B3C;color:#5c0f19;border-radius:14px;padding:14px 18px;line-height:1.7}
 .gb-alert b:first-child{display:block;color:#C4122F;font-size:17px;margin-bottom:4px}
-.gb-video{margin-top:12px;aspect-ratio:16/9;border-radius:12px;border:2px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:15px;background:var(--paper-2)}
 .home-alert{display:flex;align-items:center;gap:12px;background:#FDECEA;border:1.5px solid #E21B3C;color:#5c0f19;border-radius:14px;padding:12px 16px;margin:16px 0;text-decoration:none;line-height:1.55}
 .home-alert .ha-i{flex:none;width:34px;height:34px;border-radius:50%;background:#E21B3C;color:#fff;display:grid;place-items:center;font-weight:800}
 .home-alert b{color:#C4122F}
@@ -742,11 +741,11 @@ footer h3{color:var(--ink)}
       </div>
       <div class="panel" style="margin-top:14px">
         <h3>教學影片</h3>
-        <div class="gb-video">影片製作中，完成後會放在這裡</div>
+        <video class="player" src="img/gb/garble.mp4" poster="img/gb/garble.jpg" controls playsinline preload="metadata" controlslist="nodownload" style="margin-top:12px;width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block"></video>
       </div>
       <div class="panel" style="margin-top:14px">
         <h3>圖文教學</h3>
-        <div class="swipe wide w169" data-swipe style="margin-top:10px"><div class="swipe-track"><img class="zoom" src="img/gb/g-01.jpg" alt="頒獎台前出現亂碼解決方式" loading="lazy"><img class="zoom" src="img/gb/g-02.jpg" alt="頒獎台前螢幕畫面出現亂碼" loading="lazy"><img class="zoom" src="img/gb/g-03.jpg" alt="點擊個人資料夾，點擊題目開啟題目頁面" loading="lazy"><img class="zoom" src="img/gb/g-04.jpg" alt="點擊【選項】→【報告】，遊戲開始前可先開好題目頁面" loading="lazy"><img class="zoom" src="img/gb/g-05.jpg" alt="選擇多人參與該場遊戲報告（通常在最上面）" loading="lazy"><img class="zoom" src="img/gb/g-06.jpg" alt="遊戲報告頁面：點擊參與者看排名、點擊檢視頒獎台播放動畫" loading="lazy"><img class="zoom" src="img/gb/g-07.jpg" alt="進階版：開啟遊戲後有玩家加入時，先開好報告頁面" loading="lazy"><img class="zoom" src="img/gb/g-08.jpg" alt="進階版：看到亂碼時按 Ctrl+Tab 切換至後台報告" loading="lazy"><img class="zoom" src="img/gb/g-09.jpg" alt="排名列表畫面（可看到所有名次）" loading="lazy"><img class="zoom" src="img/gb/g-10.jpg" alt="頒獎台畫面（固定顯示前三名，第四、五名約 5 秒）" loading="lazy"><img class="zoom" src="img/gb/g-11.jpg" alt="前五名玩家手機顯示名次，其他玩家只顯示分數" loading="lazy"></div></div>
+        <div class="swipe wide w169" data-swipe style="margin-top:10px"><div class="swipe-track"><img class="zoom" src="img/gb/g-01.jpg" alt="頒獎台前出現亂碼解決方式" loading="lazy"><img class="zoom" src="img/gb/g-02.jpg" alt="頒獎台前螢幕畫面出現亂碼" loading="lazy"><img class="zoom" src="img/gb/g-03.jpg" alt="點擊個人資料夾，點擊題目開啟題目頁面" loading="lazy"><img class="zoom" src="img/gb/g-04.jpg" alt="點擊【選項】→【報告】，遊戲開始前可先開好題目頁面" loading="lazy"><img class="zoom" src="img/gb/g-05.jpg" alt="選擇多人參與該場遊戲報告（通常在最上面）" loading="lazy"><img class="zoom" src="img/gb/g-06.jpg" alt="遊戲報告頁面：點擊參與者看排名、點擊檢視頒獎台播放動畫" loading="lazy"><img class="zoom" src="img/gb/g-07.jpg" alt="進階版：開啟遊戲後有玩家加入時，先開好報告頁面" loading="lazy"><img class="zoom" src="img/gb/g-08.jpg" alt="進階版：看到亂碼時按 Ctrl+Tab 切換至後台報告" loading="lazy"><img class="zoom" src="img/gb/g-09.jpg" alt="排名列表畫面（可看到所有名次）" loading="lazy"><img class="zoom" src="img/gb/g-10.jpg" alt="頒獎台畫面（固定顯示前三名，第四、五名約 5 秒）" loading="lazy"><img class="zoom" src="img/gb/g-11.jpg" alt="前五名玩家手機顯示名次，其他玩家只顯示分數" loading="lazy"></div><button type="button" class="swipe-btn prev" aria-label="上一張">‹</button><button type="button" class="swipe-btn next" aria-label="下一張">›</button><div class="swipe-count"></div></div>
       </div>
       <p style="margin-top:14px;color:var(--muted);font-size:14px">若有遇到其他系統異常問題，請回報給 <a href="https://lin.ee/VGkH9Ps" target="_blank" rel="noopener">官方帳號小幫手</a>。</p>
     </div>
@@ -1765,6 +1764,7 @@ function initSwipe(root){ root.querySelectorAll("[data-swipe]").forEach(w=>{ con
 document.addEventListener("contextmenu",e=>{ if(e.target.closest(".dl-ok")) return; if(e.target.closest("img,video,.slide,.thumb")) e.preventDefault() });
 document.addEventListener("dragstart",e=>{ if(e.target.closest(".dl-ok")) return; if(e.target.closest("img,video,.slide")) e.preventDefault() });
 initSwipe($('[data-page="qrcode"]'));
+initSwipe($('[data-page="guide"]'));
 document.querySelectorAll("video").forEach(v=>v.setAttribute("controlsList","nodownload"));
 new MutationObserver(()=>document.querySelectorAll("video:not([controlslist])").forEach(v=>{v.setAttribute("controlsList","nodownload");v.disablePictureInPicture=true})).observe(document.body,{childList:true,subtree:true});
 /* back to top */
