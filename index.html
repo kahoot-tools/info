@@ -198,6 +198,11 @@ ul.clean .sub-dots li::before{transform:none;content:"";position:absolute;left:2
 @media(max-width:560px){.chaps{grid-template-columns:1fr}}
 [data-sub="transfer"] .swipe-track img.zoom,[data-sub="self"] .swipe-track img.zoom,[data-page="qrcode"] .swipe-track img.zoom{cursor:zoom-in}
 .nl-swipe+.swipe-thumbs{margin:0;max-width:640px}
+.gb-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.gb-pair figure{margin:0}
+.gb-pair img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+.gb-pair figcaption{color:var(--muted);font-size:12.5px;margin-top:6px;text-align:center;line-height:1.5}
+@media (max-width:640px){.gb-pair{grid-template-columns:1fr}}
 .gb-alert{background:#FFF6DD;border:1.5px solid #E8B93A;color:#5a4100;border-radius:14px;padding:14px 18px;line-height:1.7}
 .gb-alert b:first-child{display:block;color:#9A6500;font-size:17px;margin-bottom:4px}
 .home-alert{display:flex;align-items:center;gap:12px;background:#FFF6DD;border:1.5px solid #E8B93A;color:#5a4100;border-radius:14px;padding:12px 16px;margin:16px 0;text-decoration:none;line-height:1.55}
@@ -731,7 +736,10 @@ footer h3{color:var(--ink)}
       <div class="panel" style="margin-top:14px">
         <h3>絕大部分客戶使用順利</h3>
         <p style="margin-top:6px">12/12–12/13 絕大部分客戶回報一切順利、使用正常，12/13 當天也沒有客戶遇到亂碼問題；提前準備好應對方式，只是以防萬一。</p>
-        <img class="zoom" src="img/gb/report-1213.jpg" alt="Kahoot 使用狀況回報：絕大部分客戶表示一切順利、使用正常" loading="lazy" style="margin-top:12px;width:100%;max-width:760px;display:block;border-radius:12px">
+        <div class="gb-pair">
+          <figure><img class="zoom" src="img/gb/report-1213.jpg" alt="Kahoot 使用狀況回報：絕大部分客戶表示一切順利、使用正常" loading="lazy"><figcaption>客戶使用狀況回報</figcaption></figure>
+          <figure><img class="zoom" src="img/gb/official-reply.jpg" alt="Kahoot 官方技術團隊回覆：已發布修正（附中文翻譯）" loading="lazy"><figcaption>官方回覆內容整理（附中文翻譯），原文為英文信件</figcaption></figure>
+        </div>
       </div>
       <div class="panel" style="margin-top:14px">
         <h3>應對方式（重點整理）</h3>
@@ -1255,6 +1263,8 @@ const FAQ = {
 [
 "頒獎台前畫面出現亂碼怎麼辦？",
 "少數場次曾在頒獎台前遇到螢幕出現亂碼，Kahoot 官方技術團隊已發布修正，目前應已不會再發生。若仍遇到，可切換到題目的報告頁面查看完整排名或播放頒獎台，並回報給官方帳號小幫手。",
+"IMG:img/gb/official-reply.jpg|Kahoot 官方技術團隊回覆：已發布修正（附中文翻譯）",
+"※ 官方回覆內容整理（附中文翻譯），原文為英文信件",
 "BTN:查看亂碼解決方式|#guide-garble"
 ],
 [
