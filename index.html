@@ -992,7 +992,7 @@ footer h3{color:var(--ink)}
       <div class="panel">
         <h3>🧰 工具箱</h3>
         <p style="margin-top:6px;color:var(--muted)">製作題目時可搭配使用的小工具，點擊會開新分頁。</p>
-        <div class="tool-grid"><a class="tool-card" href="https://kahoot-tools.github.io/text/" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🔢</span><span class="tool-tx"><b>字數計算機</b><small>貼上題目或選項，即時檢查有沒有超過字數限制（題目 120 字、選項 75 字）。</small></span><span class="tool-go" aria-hidden="true">↗</span></a><a class="tool-card" href="https://kahoot-tools.github.io/text/maker.html" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🖼️</span><span class="tool-tx"><b>題目圖片製作</b><small>題目字數太多或想加文字說明時，可做成圖片放在題目上。</small></span><span class="tool-go" aria-hidden="true">↗</span></a><a class="tool-card" href="https://kahoot-tools.github.io/text/option.html" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🧩</span><span class="tool-tx"><b>選項圖片製作</b><small>想讓選項同時顯示圖片和文字時，可把文字壓在圖片上。</small></span><span class="tool-go" aria-hidden="true">↗</span></a></div>
+        <div class="tool-grid"><a class="tool-card" href="https://kahoot-tools.github.io/text/" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🔢</span><span class="tool-tx"><b>字數計算機</b><small>貼上題目或選項，即時檢查有沒有超過字數限制（題目 120 字、選項 75 字）。</small></span><span class="tool-go" aria-hidden="true">↗</span></a><a class="tool-card" href="https://kahoot-tools.github.io/text/maker.html" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🖼️</span><span class="tool-tx"><b>題目圖片製作</b><small>題目字數太多或想加文字說明時，可做成圖片放在題目上。</small></span><span class="tool-go" aria-hidden="true">↗</span></a><a class="tool-card" href="https://kahoot-tools.github.io/text/option.html" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🧩</span><span class="tool-tx"><b>選項圖片製作</b><small>想讓選項同時顯示圖片和文字時，可把文字壓在圖片上。</small></span><span class="tool-go" aria-hidden="true">↗</span></a><a class="tool-card" href="https://kahoot-tools.github.io/text/mahjong.html" target="_blank" rel="noopener"><span class="tool-ic" aria-hidden="true">🀄</span><span class="tool-tx"><b>麻將題目產生器</b><small>排好麻將牌型，快速做成「聽什麼牌」的題目圖片。</small></span><span class="tool-go" aria-hidden="true">↗</span></a></div>
       </div>
     </div>
   </div>
@@ -1574,7 +1574,7 @@ const shp = i => `<svg class="shp" aria-hidden="true"><use href="#${SH[i%4]}"/><
 
 const FAQ_KEYS = {"帳號相關":"account","題目相關":"quiz","遊戲相關":"game","遊戲設定":"settings"};
 const GUIDE_SUBS = [["video","示範影片","主控台與玩家畫面操作示範"],["garble","亂碼解決","頒獎台前出現亂碼的應對方式"],["login","登入後台","開啟網站、驗證、找資料夾"],["edit","編輯題目","標題設定與編輯畫面"],["play","開始遊戲","實況主持、等待大廳、答題、頒獎台"],["phone","玩家教學","玩家加入與作答畫面"],["text","文字教學","完整遊戲流程"]];
-const MAKE_SUBS = [["ghost","代做題目","題目編輯器、收檔方式"],["transfer","轉移題目","分享連結、群組共享"],["self","自行編輯","租借期間自行建立題目"],["notes","題目設定注意事項","題目檔需包含的內容與限制"],["tools","🧰 工具箱","字數計算、題目／選項圖片製作"]];
+const MAKE_SUBS = [["ghost","代做題目","題目編輯器、收檔方式"],["transfer","轉移題目","分享連結、群組共享"],["self","自行編輯","租借期間自行建立題目"],["notes","題目設定注意事項","題目檔需包含的內容與限制"],["tools","🧰 工具箱","字數計算、圖片製作、麻將題目"]];
 const NAV = [
   {id:"faq",t:"常見問答",d:"",subs:Object.entries(FAQ_KEYS).map(([n,k])=>[k,n,(FAQ[n]||[]).length?`${FAQ[n].length} 題`:"建議設定"])},
   {id:"guide",t:"操作教學",d:"",subs:GUIDE_SUBS},
